@@ -1,9 +1,7 @@
 package com.jeff.pets.cobblepets.client;
 
 import com.jeff.pets.client.Central;
-import com.jeff.pets.client.PetsConfig;
 import com.mojang.brigadier.context.CommandContext;
-import me.shedaniel.autoconfig.AutoConfig;
 import net.fabricmc.fabric.api.client.command.v2.FabricClientCommandSource;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
@@ -21,7 +19,7 @@ public class StaticUtils {
 
     public static void spawnEntity(CommandContext<FabricClientCommandSource> context, Entity entity, String activePet) {
         Utils.setActivePet(entity, activePet);
-        AutoConfig.getConfigHolder(PetsConfig.class).save();
+        Central.get().saveConfig();
         context.getSource().sendFeedback(Component.literal("§b[PetsMod] §aYour active pet has been switched to " + activePet.replace("_", " ")));
         Central.despawnPet();
         Central.summonPet();

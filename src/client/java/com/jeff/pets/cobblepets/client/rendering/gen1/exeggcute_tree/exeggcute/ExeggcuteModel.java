@@ -8,7 +8,8 @@ import com.jeff.pets.cobblepets.pets.gen1.voltorb.Voltorb;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.exeggcuteSkin;
 
 public class ExeggcuteModel extends GeoModel<Exeggcute> {
     @Override
@@ -18,7 +19,7 @@ public class ExeggcuteModel extends GeoModel<Exeggcute> {
 
     @Override
     public @NotNull Identifier getModelResource(@NotNull GeoRenderState state) {
-        return COBBLE_CONFIG.exeggcuteSkin.equals("alolan") ? Utils.cobble("exeggcute_alolan") : Utils.cobble("exeggcute");
+        return exeggcuteSkin.equals("alolan") ? Utils.cobble("exeggcute_alolan") : Utils.cobble("exeggcute");
     }
 
     @Override
@@ -28,6 +29,6 @@ public class ExeggcuteModel extends GeoModel<Exeggcute> {
 
     @Override
     public Identifier getTextureResource(GeoRenderState geoRenderState) {
-        return Utils.getSkin(COBBLE_CONFIG.exeggcuteSkin, "textures/entity/exeggcute-tree/exeggcute/", "exeggcute");
+        return Utils.getSkin(exeggcuteSkin, "textures/entity/exeggcute-tree/exeggcute/", "exeggcute");
     }
 }

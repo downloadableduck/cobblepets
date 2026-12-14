@@ -6,7 +6,7 @@ import com.jeff.pets.cobblepets.client.rendering.GeoModel;
 import com.jeff.pets.cobblepets.pets.gen1.bellsprout.Victreebel;
 import net.minecraft.resources.Identifier;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class VictreebelModel extends GeoModel<Victreebel> {
     @Override
@@ -17,6 +17,6 @@ public class VictreebelModel extends GeoModel<Victreebel> {
     @Override
     public Identifier getTextureResource(GeoRenderState renderState) {
         String base = "textures/entity/bellsprout-tree/victreebel/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "victreebel.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "victreebel.png");
     }
 }

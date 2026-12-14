@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.pidgey.Pidgeotto;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class PidgeottoModel extends GeoModel<@NotNull Pidgeotto> {
     @Override
@@ -18,7 +18,7 @@ public class PidgeottoModel extends GeoModel<@NotNull Pidgeotto> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/pidgey-tree/pidgeotto/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "pidgeotto.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "pidgeotto.png");
     }
 
     @Override

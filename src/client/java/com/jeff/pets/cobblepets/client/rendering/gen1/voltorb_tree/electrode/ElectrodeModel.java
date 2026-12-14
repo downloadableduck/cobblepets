@@ -8,7 +8,8 @@ import com.jeff.pets.cobblepets.pets.gen1.voltorb.Voltorb;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.electrodeSkin;
 
 public class ElectrodeModel extends GeoModel<Electrode> {
     @Override
@@ -18,7 +19,7 @@ public class ElectrodeModel extends GeoModel<Electrode> {
 
     @Override
     public @NotNull Identifier getModelResource(@NotNull GeoRenderState state) {
-        return COBBLE_CONFIG.electrodeSkin.equals("hisuian") ? Utils.cobble("electrode_hisuian") : Utils.cobble("electrode");
+        return electrodeSkin.equals("hisuian") ? Utils.cobble("electrode_hisuian") : Utils.cobble("electrode");
     }
 
     @Override
@@ -28,6 +29,6 @@ public class ElectrodeModel extends GeoModel<Electrode> {
 
     @Override
     public Identifier getTextureResource(GeoRenderState geoRenderState) {
-        return Utils.getSkin(COBBLE_CONFIG.electrodeSkin, "textures/entity/voltorb-tree/electrode/", "electrode");
+        return Utils.getSkin(electrodeSkin, "textures/entity/voltorb-tree/electrode/", "electrode");
     }
 }

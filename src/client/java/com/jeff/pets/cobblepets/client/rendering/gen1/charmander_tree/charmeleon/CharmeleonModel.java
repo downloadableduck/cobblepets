@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.charmander.Charmeleon;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class CharmeleonModel extends GeoModel<@NotNull Charmeleon> {
     @Override
@@ -18,7 +18,7 @@ public class CharmeleonModel extends GeoModel<@NotNull Charmeleon> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/charmander-tree/charmeleon/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "charmeleon.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "charmeleon.png");
     }
 
     @Override

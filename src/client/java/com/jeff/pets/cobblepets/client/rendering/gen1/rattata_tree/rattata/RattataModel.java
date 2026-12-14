@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.rattata.Rattata;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class RattataModel extends GeoModel<@NotNull Rattata> {
     @Override
@@ -18,7 +18,7 @@ public class RattataModel extends GeoModel<@NotNull Rattata> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/rattata-tree/rattata/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "rattata.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "rattata.png");
     }
 
     @Override

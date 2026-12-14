@@ -7,7 +7,8 @@ import com.jeff.pets.cobblepets.pets.gen1.slowpoke.Slowbro;
 import com.jeff.pets.cobblepets.pets.gen1.slowpoke.Slowpoke;
 import net.minecraft.resources.Identifier;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.slowpokeSkin;
 
 public class SlowpokeModel extends GeoModel<Slowpoke> {
     @Override
@@ -18,6 +19,6 @@ public class SlowpokeModel extends GeoModel<Slowpoke> {
     @Override
     public Identifier getTextureResource(GeoRenderState geoRenderState) {
         String base = "textures/entity/slowpoke-tree/slowpoke/";
-        return Utils.getSkin(COBBLE_CONFIG.slowpokeSkin, base, "slowpoke");
+        return Utils.getSkin(slowpokeSkin, base, "slowpoke");
     }
 }

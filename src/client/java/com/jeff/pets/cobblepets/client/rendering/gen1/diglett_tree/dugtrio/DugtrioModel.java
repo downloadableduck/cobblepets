@@ -9,13 +9,14 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.dugtrioSkin;
 
 public class DugtrioModel extends GeoModel<@NotNull Dugtrio> {
 
     @Override
     public @NotNull Identifier getModelResource(@NotNull GeoRenderState renderState) {
-        if (COBBLE_CONFIG.dugtrioSkin.equals("alolan")) {
+        if (dugtrioSkin.equals("alolan")) {
             return Utils.cobble("dugtrio_alolan");
         } else {
             return Utils.cobble("dugtrio");
@@ -25,11 +26,11 @@ public class DugtrioModel extends GeoModel<@NotNull Dugtrio> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/diglett-tree/dugtrio/";
-        if (COBBLE_CONFIG.dugtrioSkin.equals("normal") && !COBBLE_CONFIG.isShiny) {
+        if (dugtrioSkin.equals("normal") && !CobblepetsClient.isShiny) {
             return Utils.cobble(id + "dugtrio.png");
-        } else if (COBBLE_CONFIG.dugtrioSkin.equals("normal") && COBBLE_CONFIG.isShiny) {
+        } else if (dugtrioSkin.equals("normal") && CobblepetsClient.isShiny) {
             return Utils.cobble(id + "shiny.png");
-        } else if (COBBLE_CONFIG.dugtrioSkin.equals("alolan") && !COBBLE_CONFIG.isShiny) {
+        } else if (dugtrioSkin.equals("alolan") && !CobblepetsClient.isShiny) {
             return Utils.cobble(id + "alolan.png");
         } else {
             return Utils.cobble(id + "alolan_shiny.png");

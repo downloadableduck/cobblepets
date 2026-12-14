@@ -8,7 +8,8 @@ import com.jeff.pets.cobblepets.pets.gen1.grimer.Muk;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.grimerSkin;
 
 public class GrimerModel extends GeoModel<Grimer> {
     @Override
@@ -23,11 +24,11 @@ public class GrimerModel extends GeoModel<Grimer> {
 
     @Override
     public @NotNull Identifier getModelResource(@NotNull GeoRenderState state) {
-        return COBBLE_CONFIG.grimerSkin.equals("alolan") ? Utils.cobble("grimer_alolan") : Utils.cobble("grimer");
+        return grimerSkin.equals("alolan") ? Utils.cobble("grimer_alolan") : Utils.cobble("grimer");
     }
 
     @Override
     public Identifier getTextureResource(GeoRenderState geoRenderState) {
-        return Utils.getSkin(COBBLE_CONFIG.grimerSkin, "textures/entity/grimer-tree/grimer/", "grimer");
+        return Utils.getSkin(grimerSkin, "textures/entity/grimer-tree/grimer/", "grimer");
     }
 }

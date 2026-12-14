@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.poliwag.Poliwhirl;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class PoliwhirlModel extends GeoModel<Poliwhirl> {
     @Override
@@ -18,6 +18,6 @@ public class PoliwhirlModel extends GeoModel<Poliwhirl> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String base = "textures/entity/poliwag-tree/poliwhirl/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "poliwhirl.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "poliwhirl.png");
     }
 }

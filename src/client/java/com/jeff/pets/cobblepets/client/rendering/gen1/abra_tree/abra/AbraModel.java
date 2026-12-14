@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.abra.Abra;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class AbraModel extends GeoModel<Abra> {
     @Override
@@ -18,6 +18,6 @@ public class AbraModel extends GeoModel<Abra> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String base = "textures/entity/abra-tree/abra/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "abra.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "abra.png");
     }
 }

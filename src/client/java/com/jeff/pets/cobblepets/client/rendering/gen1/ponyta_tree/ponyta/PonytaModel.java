@@ -8,7 +8,8 @@ import com.jeff.pets.cobblepets.pets.gen1.ponyta.Ponyta;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.ponytaSkin;
 
 public class PonytaModel extends GeoModel<Ponyta> {
     @Override
@@ -18,7 +19,7 @@ public class PonytaModel extends GeoModel<Ponyta> {
 
     @Override
     public @NotNull Identifier getModelResource(@NotNull GeoRenderState state) {
-        if (COBBLE_CONFIG.ponytaSkin.equals("galarian")) {
+        if (ponytaSkin.equals("galarian")) {
             return Utils.cobble("ponyta_galarian");
         }
         return Utils.cobble("ponyta");
@@ -32,9 +33,9 @@ public class PonytaModel extends GeoModel<Ponyta> {
     @Override
     public Identifier getTextureResource(GeoRenderState renderState) {
         String base = "textures/entity/ponyta-tree/ponyta/";
-        if (COBBLE_CONFIG.ponytaSkin.equals("galarian")) {
-            return COBBLE_CONFIG.isShiny ? Utils.cobble(base + "galarian_shiny.png") : Utils.cobble(base + "galarian.png");
+        if (ponytaSkin.equals("galarian")) {
+            return CobblepetsClient.isShiny ? Utils.cobble(base + "galarian_shiny.png") : Utils.cobble(base + "galarian.png");
         }
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "ponyta.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "ponyta.png");
     }
 }

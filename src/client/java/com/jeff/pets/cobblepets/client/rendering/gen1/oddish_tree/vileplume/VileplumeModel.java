@@ -7,7 +7,8 @@ import com.jeff.pets.cobblepets.pets.gen1.oddish.Vileplume;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.vileplumeSkin;
 
 public class VileplumeModel extends GeoModel<Vileplume> {
     @Override
@@ -18,11 +19,11 @@ public class VileplumeModel extends GeoModel<Vileplume> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/oddish-tree/vileplume/";
-        if (COBBLE_CONFIG.vileplumeSkin.equals("normal") && !COBBLE_CONFIG.isShiny) {
+        if (vileplumeSkin.equals("normal") && !CobblepetsClient.isShiny) {
             return Utils.cobble(id + "vileplume.png");
-        } else if (COBBLE_CONFIG.vileplumeSkin.equals("normal") && COBBLE_CONFIG.isShiny) {
+        } else if (vileplumeSkin.equals("normal") && CobblepetsClient.isShiny) {
             return Utils.cobble(id + "shiny.png");
-        } else if (COBBLE_CONFIG.vileplumeSkin.equals("valencian") && !COBBLE_CONFIG.isShiny) {
+        } else if (vileplumeSkin.equals("valencian") && !CobblepetsClient.isShiny) {
             return Utils.cobble(id + "valencian.png");
         } else {
             return Utils.cobble(id + "valencian_shiny.png");

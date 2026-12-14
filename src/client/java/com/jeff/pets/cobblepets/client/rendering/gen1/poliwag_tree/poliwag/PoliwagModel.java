@@ -6,7 +6,7 @@ import com.jeff.pets.cobblepets.client.rendering.GeoModel;
 import com.jeff.pets.cobblepets.pets.gen1.poliwag.Poliwag;
 import net.minecraft.resources.Identifier;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class PoliwagModel extends GeoModel<Poliwag> {
     @Override
@@ -17,6 +17,6 @@ public class PoliwagModel extends GeoModel<Poliwag> {
     @Override
     public Identifier getTextureResource(GeoRenderState renderState) {
         String base = "textures/entity/poliwag-tree/poliwag/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "poliwag.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "poliwag.png");
     }
 }

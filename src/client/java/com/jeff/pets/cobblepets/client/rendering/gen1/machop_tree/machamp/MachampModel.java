@@ -6,7 +6,7 @@ import com.jeff.pets.cobblepets.client.rendering.GeoModel;
 import com.jeff.pets.cobblepets.pets.gen1.machop.Machamp;
 import net.minecraft.resources.Identifier;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class MachampModel extends GeoModel<Machamp> {
     @Override
@@ -17,6 +17,6 @@ public class MachampModel extends GeoModel<Machamp> {
     @Override
     public Identifier getTextureResource(GeoRenderState renderState) {
         String base = "textures/entity/machop-tree/machamp/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(base + "shiny.png"): Utils.cobble(base + "machamp.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(base + "shiny.png"): Utils.cobble(base + "machamp.png");
     }
 }

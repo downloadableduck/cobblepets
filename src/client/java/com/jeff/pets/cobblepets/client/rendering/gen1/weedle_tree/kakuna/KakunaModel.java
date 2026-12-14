@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.weedle.Kakuna;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class KakunaModel extends GeoModel<@NotNull Kakuna> {
     @Override
@@ -18,7 +18,7 @@ public class KakunaModel extends GeoModel<@NotNull Kakuna> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/weedle-tree/kakuna/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "kakuna.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "kakuna.png");
     }
 
     @Override

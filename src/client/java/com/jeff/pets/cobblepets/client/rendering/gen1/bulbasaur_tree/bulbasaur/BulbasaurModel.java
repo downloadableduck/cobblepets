@@ -7,7 +7,7 @@ import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
 import static com.jeff.pets.cobblepets.Cobblepets.MOD_ID;
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class BulbasaurModel extends GeoModel<@NotNull Bulbasaur> {
 
@@ -23,7 +23,7 @@ public class BulbasaurModel extends GeoModel<@NotNull Bulbasaur> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState geoRenderState) {
         String id = "textures/entity/bulbasaur-tree/bulbasaur/";
-        return (COBBLE_CONFIG.isShiny) ? Identifier.fromNamespaceAndPath(MOD_ID, id + "shiny.png") : Identifier.fromNamespaceAndPath(MOD_ID, id + "bulbasaur.png");
+        return (CobblepetsClient.isShiny) ? Identifier.fromNamespaceAndPath(MOD_ID, id + "shiny.png") : Identifier.fromNamespaceAndPath(MOD_ID, id + "bulbasaur.png");
     }
 
     @Override

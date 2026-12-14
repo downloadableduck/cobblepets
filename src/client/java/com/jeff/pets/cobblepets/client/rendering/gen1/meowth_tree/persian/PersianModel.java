@@ -7,14 +7,15 @@ import com.jeff.pets.cobblepets.pets.gen1.meowth.Persian;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.persianSkin;
 
 public class PersianModel extends GeoModel<Persian> {
     @Override
     public String resourceLocation() {
-        if (COBBLE_CONFIG.persianSkin.equals("alolan")) {
+        if (persianSkin.equals("alolan")) {
             return "persian_alolan";
-        } else if (COBBLE_CONFIG.persianSkin.equals("galarian")) {
+        } else if (persianSkin.equals("galarian")) {
             return "persian_galarian";
         }
         return "persian";
@@ -23,12 +24,12 @@ public class PersianModel extends GeoModel<Persian> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String base = "textures/entity/meowth-tree/persian/";
-        if (COBBLE_CONFIG.persianSkin.equals("alolan")) {
-            if (COBBLE_CONFIG.isShiny) {
+        if (persianSkin.equals("alolan")) {
+            if (CobblepetsClient.isShiny) {
                 return Utils.cobble(base + "alolan_shiny.png");
             }
             return Utils.cobble(base + "alolan.png");
         }
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "persian.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "persian.png");
     }
 }

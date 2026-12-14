@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.ekans.Ekans;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class EkansModel extends GeoModel<@NotNull Ekans> {
     @Override
@@ -18,7 +18,7 @@ public class EkansModel extends GeoModel<@NotNull Ekans> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/ekans-tree/ekans/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "ekans.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "ekans.png");
     }
 
     @Override

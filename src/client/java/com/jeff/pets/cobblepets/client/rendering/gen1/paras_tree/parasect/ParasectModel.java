@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.paras.Parasect;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class ParasectModel extends GeoModel<Parasect> {
     @Override
@@ -18,6 +18,6 @@ public class ParasectModel extends GeoModel<Parasect> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/paras-tree/parasect/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "parasect.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "parasect.png");
     }
 }

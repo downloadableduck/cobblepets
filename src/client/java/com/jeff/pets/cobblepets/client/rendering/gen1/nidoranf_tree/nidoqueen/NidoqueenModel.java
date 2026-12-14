@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.nidoramf.Nidoqueen;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class NidoqueenModel extends GeoModel<@NotNull Nidoqueen> {
     @Override
@@ -18,7 +18,7 @@ public class NidoqueenModel extends GeoModel<@NotNull Nidoqueen> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/nidoranf-tree/nidoqueen/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "nidoqueen.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "nidoqueen.png");
     }
 
     @Override

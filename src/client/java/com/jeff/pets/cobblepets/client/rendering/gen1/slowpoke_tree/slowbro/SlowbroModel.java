@@ -8,7 +8,8 @@ import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.slowbroSkin;
 
 public class SlowbroModel extends GeoModel<Slowbro> {
     @Override
@@ -18,7 +19,7 @@ public class SlowbroModel extends GeoModel<Slowbro> {
 
     @Override
     public @NotNull Identifier getModelResource(@NotNull GeoRenderState state) {
-        return COBBLE_CONFIG.slowbroSkin.equals("galarian") ? Utils.cobble("slowbro_galarian") : Utils.cobble("slowbro");
+        return slowbroSkin.equals("galarian") ? Utils.cobble("slowbro_galarian") : Utils.cobble("slowbro");
     }
 
     @Override
@@ -29,6 +30,6 @@ public class SlowbroModel extends GeoModel<Slowbro> {
     @Override
     public Identifier getTextureResource(GeoRenderState geoRenderState) {
         String base = "textures/entity/slowpoke-tree/slowbro/";
-        return Utils.getSkin(COBBLE_CONFIG.slowbroSkin, base, "slowbro");
+        return Utils.getSkin(slowbroSkin, base, "slowbro");
     }
 }

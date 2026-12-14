@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.tentacool.Tentacool;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class TentacoolModel extends GeoModel<Tentacool> {
     @Override
@@ -18,6 +18,6 @@ public class TentacoolModel extends GeoModel<Tentacool> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String base = "textures/entity/tentacool-tree/tentacool/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "tentacool.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "tentacool.png");
     }
 }

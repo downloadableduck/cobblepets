@@ -7,7 +7,8 @@ import com.jeff.pets.cobblepets.pets.gen1.bulbasaur.caterpie.Butterfree;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.butterfreeSkin;
 
 public class ButterfreeModel extends GeoModel<@NotNull Butterfree> {
     @Override
@@ -18,11 +19,11 @@ public class ButterfreeModel extends GeoModel<@NotNull Butterfree> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/caterpie-tree/butterfree/";
-        if (COBBLE_CONFIG.butterfreeSkin.equals("normal") && !COBBLE_CONFIG.isShiny) {
+        if (butterfreeSkin.equals("normal") && !CobblepetsClient.isShiny) {
             return Utils.cobble(id + "butterfree.png");
-        } else if (COBBLE_CONFIG.butterfreeSkin.equals("normal") && COBBLE_CONFIG.isShiny) {
+        } else if (butterfreeSkin.equals("normal") && CobblepetsClient.isShiny) {
             return Utils.cobble(id + "shiny.png");
-        } else if (COBBLE_CONFIG.butterfreeSkin.equals("valencian") && !COBBLE_CONFIG.isShiny) {
+        } else if (butterfreeSkin.equals("valencian") && !CobblepetsClient.isShiny) {
             return Utils.cobble(id + "valencian.png");
         } else {
             return Utils.cobble(id + "valencian_shiny.png");

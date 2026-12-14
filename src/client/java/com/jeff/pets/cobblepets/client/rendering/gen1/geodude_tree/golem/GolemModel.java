@@ -8,7 +8,8 @@ import com.jeff.pets.cobblepets.pets.gen1.geodude.Golem;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.golemSkin;
 
 public class GolemModel extends GeoModel<Golem> {
     @Override
@@ -18,7 +19,7 @@ public class GolemModel extends GeoModel<Golem> {
 
     @Override
     public @NotNull Identifier getModelResource(@NotNull GeoRenderState state) {
-        if (COBBLE_CONFIG.golemSkin.equals("alolan")) {
+        if (golemSkin.equals("alolan")) {
             return Utils.cobble("golem_alolan");
         }
         return Utils.cobble("golem");
@@ -32,9 +33,9 @@ public class GolemModel extends GeoModel<Golem> {
     @Override
     public Identifier getTextureResource(GeoRenderState renderState) {
         String base = "textures/entity/geodude-tree/golem/";
-        if (COBBLE_CONFIG.golemSkin.equals("alolan")) {
-            return COBBLE_CONFIG.isShiny ? Utils.cobble(base + "alolan_shiny.png") : Utils.cobble(base + "alolan.png");
+        if (golemSkin.equals("alolan")) {
+            return CobblepetsClient.isShiny ? Utils.cobble(base + "alolan_shiny.png") : Utils.cobble(base + "alolan.png");
         }
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "golem.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "golem.png");
     }
 }

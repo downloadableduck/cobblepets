@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.bulbasaur.Ivysaur;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class IvysaurModel extends GeoModel<@NotNull Ivysaur> {
     public IvysaurModel() {
@@ -22,7 +22,7 @@ public class IvysaurModel extends GeoModel<@NotNull Ivysaur> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/bulbasaur-tree/ivysaur/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "ivysaur.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "ivysaur.png");
     }
 
     @Override

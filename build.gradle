@@ -49,7 +49,7 @@ dependencies {
     implementation("com.terraformersmc:modmenu:${project.modmenu_version}")
     //implementation "dev.isxander:yet-another-config-lib:${project.yacl_version}"
     implementation "com.geckolib:geckolib-fabric-${project.minecraft_version}:${project.geckolibVersion}"
-    implementation "maven.modrinth:pets-mod:${project.petsmod_version}"
+    implementation files('libs/pets-mod.jar')
     //implementation "maven.modrinth:pets-mod:${project.petsmod_version}:sources"
 }
 

@@ -7,7 +7,8 @@ import com.jeff.pets.cobblepets.pets.gen1.cubone.Marowak;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.marowakSkin;
 
 public class MarowakModel extends GeoModel<Marowak> {
     @Override
@@ -17,7 +18,7 @@ public class MarowakModel extends GeoModel<Marowak> {
 
     @Override
     public @NotNull Identifier getModelResource(@NotNull GeoRenderState state) {
-        return COBBLE_CONFIG.marowakSkin.equals("normal") ? Utils.cobble("marowak") : Utils.cobble("marowak_alolan");
+        return marowakSkin.equals("normal") ? Utils.cobble("marowak") : Utils.cobble("marowak_alolan");
     }
 
     @Override
@@ -27,6 +28,6 @@ public class MarowakModel extends GeoModel<Marowak> {
 
     @Override
     public Identifier getTextureResource(GeoRenderState renderState) {
-        return Utils.getSkin(COBBLE_CONFIG.marowakSkin, "textures/entity/cubone-tree/marowak/", "marowak");
+        return Utils.getSkin(marowakSkin, "textures/entity/cubone-tree/marowak/", "marowak");
     }
 }

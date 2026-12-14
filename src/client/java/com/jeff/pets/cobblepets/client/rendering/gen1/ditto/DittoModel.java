@@ -6,7 +6,7 @@ import com.jeff.pets.cobblepets.client.Utils;
 import com.jeff.pets.cobblepets.pets.gen1.ditto.Ditto;
 import net.minecraft.resources.Identifier;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class DittoModel extends GeoModel<Ditto> {
     @Override
@@ -17,7 +17,7 @@ public class DittoModel extends GeoModel<Ditto> {
     @Override
     public Identifier getTextureResource(GeoRenderState renderState) {
         String id = "textures/entity/ditto/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "ditto.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "ditto.png");
     }
 
     @Override

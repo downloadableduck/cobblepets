@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.charmander.Charizard;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class CharizardModel extends GeoModel<@NotNull Charizard> {
 
@@ -19,7 +19,7 @@ public class CharizardModel extends GeoModel<@NotNull Charizard> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/charmander-tree/charizard/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "charizard.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "charizard.png");
     }
 
     @Override

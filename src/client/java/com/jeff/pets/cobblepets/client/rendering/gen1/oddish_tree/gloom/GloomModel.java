@@ -7,7 +7,8 @@ import com.jeff.pets.cobblepets.pets.gen1.oddish.Gloom;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.gloomSkin;
 
 public class GloomModel extends GeoModel<Gloom> {
     @Override
@@ -18,11 +19,11 @@ public class GloomModel extends GeoModel<Gloom> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/oddish-tree/gloom/";
-        if (COBBLE_CONFIG.gloomSkin.equals("normal") && !COBBLE_CONFIG.isShiny) {
+        if (gloomSkin.equals("normal") && !CobblepetsClient.isShiny) {
             return Utils.cobble(id + "gloom.png");
-        } else if (COBBLE_CONFIG.gloomSkin.equals("normal") && COBBLE_CONFIG.isShiny) {
+        } else if (gloomSkin.equals("normal") && CobblepetsClient.isShiny) {
             return Utils.cobble(id + "shiny.png");
-        } else if (COBBLE_CONFIG.gloomSkin.equals("valencian") && !COBBLE_CONFIG.isShiny) {
+        } else if (gloomSkin.equals("valencian") && !CobblepetsClient.isShiny) {
             return Utils.cobble(id + "valencian.png");
         } else {
             return Utils.cobble(id + "valencian_shiny.png");

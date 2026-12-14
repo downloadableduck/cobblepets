@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.venonat.Venonat;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class VenonatModel extends GeoModel<Venonat> {
     @Override
@@ -18,6 +18,6 @@ public class VenonatModel extends GeoModel<Venonat> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/venonat-tree/venonat/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "venonat.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "venonat.png");
     }
 }

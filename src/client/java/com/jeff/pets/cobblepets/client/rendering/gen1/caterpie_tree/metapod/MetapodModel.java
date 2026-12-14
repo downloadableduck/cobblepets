@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.bulbasaur.caterpie.Metapod;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class MetapodModel extends GeoModel<@NotNull Metapod> {
     @Override
@@ -18,7 +18,7 @@ public class MetapodModel extends GeoModel<@NotNull Metapod> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/caterpie-tree/metapod/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "metapod.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "metapod.png");
     }
 
     @Override

@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.nidoranm.Nidoranm;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class NidoranmModel extends GeoModel<@NotNull Nidoranm> {
     @Override
@@ -18,7 +18,7 @@ public class NidoranmModel extends GeoModel<@NotNull Nidoranm> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/nidoranm-tree/nidoranm/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "nidoranm.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "nidoranm.png");
 
     }
 

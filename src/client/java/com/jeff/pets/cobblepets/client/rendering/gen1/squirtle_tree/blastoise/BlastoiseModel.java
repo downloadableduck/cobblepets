@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.squirtle.Blastoise;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class BlastoiseModel extends GeoModel<@NotNull Blastoise> {
     @Override
@@ -18,7 +18,7 @@ public class BlastoiseModel extends GeoModel<@NotNull Blastoise> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/squirtle-tree/blastoise/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "blastoise.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(id + "shiny.png") : Utils.cobble(id + "blastoise.png");
     }
 
     @Override

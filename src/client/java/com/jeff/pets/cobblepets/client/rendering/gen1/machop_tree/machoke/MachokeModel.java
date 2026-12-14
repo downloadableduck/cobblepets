@@ -7,7 +7,7 @@ import com.jeff.pets.cobblepets.pets.gen1.machop.Machoke;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
 
 public class MachokeModel extends GeoModel<Machoke> {
     @Override
@@ -18,6 +18,6 @@ public class MachokeModel extends GeoModel<Machoke> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String base = "textures/entity/machop-tree/machoke/";
-        return COBBLE_CONFIG.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "machoke.png");
+        return CobblepetsClient.isShiny ? Utils.cobble(base + "shiny.png") : Utils.cobble(base + "machoke.png");
     }
 }

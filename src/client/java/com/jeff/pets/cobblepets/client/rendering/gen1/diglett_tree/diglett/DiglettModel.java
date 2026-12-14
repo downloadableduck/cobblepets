@@ -7,7 +7,8 @@ import com.jeff.pets.cobblepets.pets.gen1.diglett.Diglett;
 import net.minecraft.resources.Identifier;
 import org.jetbrains.annotations.NotNull;
 
-import static com.jeff.pets.cobblepets.client.CobblepetsClient.COBBLE_CONFIG;
+import com.jeff.pets.cobblepets.client.CobblepetsClient;
+import static com.jeff.pets.cobblepets.client.CobblepetsClient.diglettSkin;
 
 public class DiglettModel extends GeoModel<Diglett> {
     @Override
@@ -18,11 +19,11 @@ public class DiglettModel extends GeoModel<Diglett> {
     @Override
     public @NotNull Identifier getTextureResource(@NotNull GeoRenderState renderState) {
         String id = "textures/entity/diglett-tree/diglett/";
-        if (COBBLE_CONFIG.diglettSkin.equals("normal") && !COBBLE_CONFIG.isShiny) {
+        if (diglettSkin.equals("normal") && !CobblepetsClient.isShiny) {
             return Utils.cobble(id + "diglett.png");
-        } else if (COBBLE_CONFIG.diglettSkin.equals("normal") && COBBLE_CONFIG.isShiny) {
+        } else if (diglettSkin.equals("normal") && CobblepetsClient.isShiny) {
             return Utils.cobble(id + "shiny.png");
-        } else if (COBBLE_CONFIG.diglettSkin.equals("alolan") && !COBBLE_CONFIG.isShiny) {
+        } else if (diglettSkin.equals("alolan") && !CobblepetsClient.isShiny) {
             return Utils.cobble(id + "alolan.png");
         } else {
             return Utils.cobble(id + "alolan_shiny.png");
